@@ -1,0 +1,12 @@
+name: SBAFlagFix
+version: 1.0.0
+main: fun.kryptonmc.sbaflagfix.SBAFlagFix
+api-version: '1.16'
+depend: [ProtocolLib]
+author: KryptonMC
+description: Replaces SBA hardcoded scoreboard team letters with colored flags.
+commands:
+  sbaflagfix:
+    description: Reload SBAFlagFix config
+    usage: /sbaflagfix reload
+    permission: sbaflagfix.admin

@@ -1,0 +1,4 @@
+# Put this marker right after %color% in plugins/SBA/sbaconfig.yml (e.g. '%color%#F# %team%: §a✓ §7%you%')
+marker: "#F#"
+# The symbol that replaces the hardcoded team letter (B, R, G, Y, etc.)
+symbol: "⚑"
