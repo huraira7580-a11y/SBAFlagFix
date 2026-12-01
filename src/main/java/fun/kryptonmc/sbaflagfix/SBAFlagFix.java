@@ -118,10 +118,10 @@ public class SBAFlagFix extends JavaPlugin {
 
         String quotedMarker = Pattern.quote(this.marker);
         this.splitJsonPattern = Pattern.compile(
-                "(\"text\"\s*:\s*\")([A-Za-z])(\s*\"[^}]*\}\s*,\s*\{[^}]*\"text\"\s*:\s*\")\s*" + quotedMarker
+                "(\"text\"\\s*:\\s*\")([A-Za-z])(\\s*\"[^}]*\\}\\s*,\\s*\\{[^}]*\"text\"\\s*:\\s*\")\\s*" + quotedMarker
         );
         this.sameComponentPattern = Pattern.compile(
-                "([A-Za-z])((?:\s|(?:§|\\u00[aA]7)[0-9a-fk-orA-FK-OR])*)" + quotedMarker
+                "([A-Za-z])((?:\\s|(?:§|\\\\[uU]00[aA]7)[0-9a-fk-orA-FK-OR])*)" + quotedMarker
         );
     }
 
